@@ -4,7 +4,7 @@ REUNIONES MIERCOLES 12:00
 
  
 
-_06/10/2022 _
+06/10/2022
 
 * Crear cuenta GitHub con correo de uclm. 
 
@@ -14,18 +14,18 @@ _06/10/2022 _
 
 * Aprender a desarrollar paquete. 
 
-_13/10/2022 _
+13/10/2022 
 
-* _Se va a trabajar con Java 8 _
+* Se va a trabajar con Java 8 
 
-* _Todos los supuestos van al github._
+* Todos los supuestos van al github.
 
-* _Documentar cada una de las reuniones, crear en github issues/ ticket para organizar el trabajo a distintas personas._
+* Documentar cada una de las reuniones, crear en github issues/ ticket para organizar el trabajo a distintas personas.
 
-* _Si se cometen fallos documentarlos en la wiki y decir como lo hemos resuelto y por qué se producía el problema original. _
+* Si se cometen fallos documentarlos en la wiki y decir como lo hemos resuelto y por qué se producía el problema original. 
 
-* _Vamos a simular código de visual paradigm a eclipse, aunque no compile. _
+* Vamos a simular código de visual paradigm a eclipse, aunque no compile. 
 
-* _Para la semana que viene hacer boceto de requisitos funcionales. _
+* Para la semana que viene hacer boceto de requisitos funcionales. 
 
-* _Leer documentario de github y hacer un proyecto a parte conjunto que sea chorra para aprender a hacer request y demás en github _
+* Leer documentario de github y hacer un proyecto a parte conjunto que sea chorra para aprender a hacer request y demás en github.
