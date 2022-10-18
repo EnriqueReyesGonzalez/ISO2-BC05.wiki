@@ -1,0 +1,1 @@
+Todos los puntos que hemos hablado en las reuniones.
