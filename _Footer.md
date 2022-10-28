@@ -1,6 +1,12 @@
 # JUEVES 20 DE OCTUBRE DE 2022 12:00 PM
 ## RESUMEN DE LA REUNION
 ### OBJETIVOS DE LA REUNION
+* Selección de un calendario de reuniones periódicas.
+* Elección del delegado del grupo y supervisor.
+* Planificación de la linea base del proyecto.
+* Clasificar supuestos provisionales para el proyecto.
+### OBJETIVOS A CUMPLIR PARA LA SIGUIENTE REUNION
+* Aclarar dudas con el cliente sobre los requisito funcionales
 ## PRIMERA ACTA DE REUNIÓN
 Observar en la carpeta de actas el pdf asociado con la primera acta de reunión del grupo
 [Primera Reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
