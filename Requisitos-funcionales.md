@@ -1,6 +1,6 @@
 Planificación de rutas
 Mostrar negocios de las rutas
-Duda para profesor: 
+
 
 Reservas??:
 El sistema nos permitirá realizar reservas en los negocios disponibles que se encuentran en la ruta elegida, una vez elegida la ruta, el usuario puede ver los negocios disponibles de esa ruta y tendrá la opción de realizar una petición de reserva en un negocio a una hora y fecha concretas, una vez realizada, esa petición llegará al responsable del negocio el cual podrá aceptar o rechazar esa petición.
