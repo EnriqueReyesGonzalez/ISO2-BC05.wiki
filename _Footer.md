@@ -1,3 +1,15 @@
+# VIERNES 28 DE OCTUBRE DE 2022 12:00PM
+## RESUMEN DE LA REUNIÓN
+### OBJETIVOS DE LA REUNIÓN
+* Instalación y puesta a punto de todo el entorno de nuestro proyecto.
+* Profundizar en los requisitos funcionales ya acordados.
+### OBJETIVOS A CUMPLIR PARA LA SIGUIENTE REUNIÓN
+* Documentar de forma concisa que debe y no debe hacer el sistema con cada requisito funcional base.
+## PRIMERA ACTA DE REUNIÓN
+Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
+[Segunda reunión]
+
+
 # JUEVES 20 DE OCTUBRE DE 2022 12:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
