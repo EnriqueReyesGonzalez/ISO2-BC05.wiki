@@ -5,7 +5,7 @@
 * Profundizar en los requisitos funcionales ya acordados.
 ### OBJETIVOS A CUMPLIR PARA LA SIGUIENTE REUNIÓN
 * Documentar de forma concisa que debe y no debe hacer el sistema con cada requisito funcional base.
-## PRIMERA ACTA DE REUNIÓN
+## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 [Segunda reunión]
 
