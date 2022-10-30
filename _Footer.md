@@ -7,7 +7,7 @@
 * Documentar de forma concisa que debe y no debe hacer el sistema con cada requisito funcional base.
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Segunda reunión]
+[Segunda reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/SEGUNDA%20ACTA%20REUNIÓN%20BC05.pdf)
 
 
 # JUEVES 20 DE OCTUBRE DE 2022 12:00 PM
