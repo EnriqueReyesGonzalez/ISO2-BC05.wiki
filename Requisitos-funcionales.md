@@ -1,7 +1,7 @@
 * Planificación de rutas
 > El sistema le mostrará al usuario todas las posibles rutas que pueda realizar.
 De todas las rutas que mostramos el usuario tendrá que seleccionar una y seguido de esto, se le mostrarán todos los negocios disponibles dentro de esa ruta. 
-De esta manera el usuario puede organizar su propia planificación con la ruta que desee seguir y los lugares que quiera visitar.
+De esta manera el usuario puede organizar su propia planificación con la ruta que desee seguir, los lugares que quiera visitar, restaurantes donde quiera comer y hostales donde dormir.
 
 * Mostrar negocios de las rutas
 > El sistema deberá proporcionar al usuario un listado con los negocios disponibles en la ruta seleccionada. 
