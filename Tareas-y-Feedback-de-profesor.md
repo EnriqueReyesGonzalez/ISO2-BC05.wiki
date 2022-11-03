@@ -37,3 +37,5 @@ REUNIONES MIERCOLES 12:00
 * Para la implementación se generará código con Visual Paradigm
 * Generar una estructura de Dominio y Persistencia para la futura implementación del proyecto
 * Ir cambiando de versiones para el proyecto
+* Instalar maven en los dispositivos de los administradores del grupo
+* Crear modulo para cada componente (hacer pull requests cada uno de los miembros del grupo al administrador)
