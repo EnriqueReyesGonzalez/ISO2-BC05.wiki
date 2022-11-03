@@ -29,3 +29,8 @@ REUNIONES MIERCOLES 12:00
 * Para la semana que viene hacer boceto de requisitos funcionales. 
 
 * Leer documentario de github y hacer un proyecto a parte conjunto que sea chorra para aprender a hacer request y demás en github.
+
+
+03/11/2022
+
+* Hacer un presupuesto estimado sobre el proyecto
