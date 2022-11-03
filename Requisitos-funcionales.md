@@ -20,7 +20,7 @@ Si la petición es rechazada, se le indicará al usuario de que se ha podido rea
 * Añadir, borrar, editar sobre negocios con su información más importante
 >El sistema deberá permitirle a los dueños añadir, borrar o editar un negocio. En el primer caso, el sistema solicitará al usuario que introduzca los datos referentes al nuevo negocio a añadir. En el caso de que se desee borrar o editar un negocio se le pedirá al usuario que introduzca los datos que identifican al mismo para, posteriormente, realizar la acción pertinente. Si los datos introducidos son incorrectos se indicará al usuario que el negocio no existe en el sistema.
 
-*Numero de peregrinos que están satisfechos con los diferentes servicios.
+* Numero de peregrinos que están satisfechos con los diferentes servicios.
 > El sistema ha de mostrar  los dueños de Pilgrimfy un numero en base a las estrellas que den a la aplicación. Ese numero solo incrementara cuando las estrellas sean entre 4 y 5. 
 
 * Supuesto: suponemos que el negocio no necesita hacer las reservas en una primera versión (Duda)
