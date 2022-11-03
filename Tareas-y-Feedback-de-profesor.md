@@ -34,4 +34,6 @@ REUNIONES MIERCOLES 12:00
 03/11/2022
 
 * Hacer un presupuesto estimado sobre el proyecto
-* Preguntar sobre la implementación del proyecto
+* Para la implementación se generará código con Visual Paradigm
+* Generar una estructura de Dominio y Persistencia para la futura implementación del proyecto
+* Ir cambiando de versiones para el proyecto
