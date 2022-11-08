@@ -10,7 +10,7 @@
 * Conectar a maven con el repositorio de github
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-
+[Tercera reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
 
 
 
