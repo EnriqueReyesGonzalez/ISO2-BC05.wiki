@@ -1,3 +1,18 @@
+# JUEVES 3 DE NOVIEMBRE DE 2022 13:00PM
+## RESUMEN DE LA REUNIÓN
+### OBJETIVOS DE LA REUNIÓN
+* 
+*  
+### OBJETIVOS A CUMPLIR PARA LA SIGUIENTE REUNIÓN
+* 
+## ACTA DE REUNION
+Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
+
+
+
+
+
+
 # VIERNES 28 DE OCTUBRE DE 2022 12:00PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
