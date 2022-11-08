@@ -1,10 +1,13 @@
 # JUEVES 3 DE NOVIEMBRE DE 2022 13:00PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
-* 
-*  
+* Traspasar los requisitos funcionales a casos de uso
+* Añadir un requisito funcional teniendo así un requisito por cada miembro del grupo
+* Asignar a cada miembro del grupo un caso de uso para desarrollarlo
 ### OBJETIVOS A CUMPLIR PARA LA SIGUIENTE REUNIÓN
-* 
+* Añadir requisito funcional para Enrique
+* Transformar esos requisitos a casos de uso
+* Conectar a maven con el repositorio de github
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 
