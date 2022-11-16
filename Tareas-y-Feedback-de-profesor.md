@@ -39,3 +39,15 @@ REUNIONES MIERCOLES 12:00
 * Ir cambiando de versiones para el proyecto
 * Instalar maven en los dispositivos de los administradores del grupo
 * Crear modulo para cada componente (hacer pull requests cada uno de los miembros del grupo al administrador)
+
+
+10/11/2022
+
+* Tener en cuenta el realise plan en la planificación por tiempo
+* Issue para que Ismael apruebe el calendario y revise la planificación
+* Asignar el trabajo a cada uno de los integrantes
+* Repartir por parejas
+* Simular el trabajo mediante los issues del github
+* Controlar los datos de la tabla de requisitos de tareas con imputaciones, poner dos columnas una con una estimación y otra con la imputación que es los datos reales
+* Pestaña de autoevaluación en la wiki 
+* Seleccionar que aspectos de calidad queremos que tenga nuestro software darle formato y expresarlo a través de las características de calidad
