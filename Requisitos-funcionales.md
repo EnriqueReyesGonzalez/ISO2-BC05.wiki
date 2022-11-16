@@ -3,7 +3,11 @@
 De todas las rutas que mostramos el usuario tendrá que seleccionar una y seguido de esto, se le mostrarán todos los negocios disponibles dentro de esa ruta. 
 De esta manera el usuario puede organizar su propia planificación con la ruta que desee seguir, los lugares que quiera visitar, restaurantes donde quiera comer y hostales donde dormir.
 Posteriormente, en esa ruta planificada entrará en accion el requisito funcional "Mostrar negocios de las rutas".
-
+* Mostrar listado negocios
+> El sistema proporciona un listado con los negocios que se encuentren en la ruta.
+/
+/
+/
 * Mostrar información sobre los negocios de las rutas
 > El sistema deberá proporcionar al usuario la información del negocio seleccionado. 
 Una vez esté seleccionada uno de los negocios, el sistema accederá a la base de datos de los negocios disponibles en dicha ruta y proporcionará al cliente la información necesaria del negocio seleccionado. 
