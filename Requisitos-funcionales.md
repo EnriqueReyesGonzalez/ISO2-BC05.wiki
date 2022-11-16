@@ -4,16 +4,16 @@ De todas las rutas que mostramos el usuario tendrá que seleccionar una y seguid
 De esta manera el usuario puede organizar su propia planificación con la ruta que desee seguir, los lugares que quiera visitar, restaurantes donde quiera comer y hostales donde dormir.
 Posteriormente, en esa ruta planificada entrará en accion el requisito funcional "Mostrar negocios de las rutas".
 * Mostrar listado negocios
-> El sistema proporciona un listado con los negocios que se encuentren en la ruta.
-/
-/
-/
+> El sistema proporciona un listado con los negocios que se encuentren en la ruta previamente añadidos de utilidad (restaurantes, hoteles...) 
+Se podrán mostrar en la vista del mapa y en listado
+Búsqueda por tipo de negocio o por el nombre
+Uno de los aspectos que no debe realizar nuestro sistema es, mostrar más allá de lo seleccionado, es decir, no mostrar negocios disponibles fuera de la ruta seleccionada. 
+
 * Mostrar información sobre los negocios de las rutas
 > El sistema deberá proporcionar al usuario la información del negocio seleccionado. 
 Una vez esté seleccionada uno de los negocios, el sistema accederá a la base de datos de los negocios disponibles en dicha ruta y proporcionará al cliente la información necesaria del negocio seleccionado. 
-Uno de los aspectos que no debe realizar nuestro sistema es, mostrar más allá de lo seleccionado, es decir, no mostrar negocios disponibles fuera de la ruta seleccionada. 
 En caso de que uno de los negocios no esté disponible ese día, se mostrará por pantalla el aviso de indisponibilidad del negocio dicho día.
-
+Cada negocio tendrá que indicar la dirección exacta, servicios y teléfono de contacto y otras opcionales dependiendo el tipo de negocio, por ejemplo un restaurante la carta o un hotel los precios por habitación
 
 * Reservas??:
 > El sistema nos permitirá realizar reservas en los negocios disponibles que se encuentran en la ruta elegida, una vez elegida la ruta, el usuario puede ver los negocios disponibles de esa ruta y tendrá la opción de realizar una petición de reserva en un negocio a una hora y fecha concretas, una vez realizada, esa petición llegará al responsable del negocio el cual podrá aceptar o rechazar esa petición.
