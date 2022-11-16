@@ -5,8 +5,8 @@ De esta manera el usuario puede organizar su propia planificación con la ruta q
 Posteriormente, en esa ruta planificada entrará en accion el requisito funcional "Mostrar negocios de las rutas".
 
 * Mostrar información sobre los negocios de las rutas
-> El sistema deberá proporcionar al usuario un listado con los negocios disponibles en la ruta seleccionada. 
-Una vez esté seleccionada una de las rutas, el sistema accederá a la base de datos de los negocios disponibles en dicha ruta y proporcionará al cliente un listado completo de los negocios disponibles en la ruta que ha seleccionado. 
+> El sistema deberá proporcionar al usuario la información del negocio seleccionado. 
+Una vez esté seleccionada uno de los negocios, el sistema accederá a la base de datos de los negocios disponibles en dicha ruta y proporcionará al cliente la información necesaria del negocio seleccionado. 
 Uno de los aspectos que no debe realizar nuestro sistema es, mostrar más allá de lo seleccionado, es decir, no mostrar negocios disponibles fuera de la ruta seleccionada. 
 En caso de que uno de los negocios no esté disponible ese día, se mostrará por pantalla el aviso de indisponibilidad del negocio dicho día.
 
