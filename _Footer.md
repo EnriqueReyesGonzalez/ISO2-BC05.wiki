@@ -1,3 +1,30 @@
+# MIÉRCOLES 16 DE NOVIEMBRE DE 2022 13:00PM
+## RESUMEN DE LA REUNIÓN
+### OBJETIVOS DE LA REUNIÓN
+* Crear planificación provisional del proyecto con su respectivo Excel
+* Repasar todos los casos de uso comentados en la reunión anterior
+## ACTA DE REUNION
+Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
+[Quinta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+
+
+
+
+
+
+
+# MIÉRCOLES 9 DE NOVIEMBRE DE 2022 13:00PM
+## RESUMEN DE LA REUNIÓN
+### OBJETIVOS DE LA REUNIÓN
+* Crear parejas para estudiar la gestión de configuración y gestión de calidad
+#### Parejas ya formadas
+* Isaac: Implementar CDU
+* Enrique: Terminar de instalar Maven e implementar CDU
+* Natalia y Darío: Investigar gestión de calidad e implementar cada uno un CDU
+* Andrés y Tomás: Investigar gestión de configuración e implementar cada uno sus CDU
+## ACTA DE REUNION
+Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
+[Cuarta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
 # JUEVES 3 DE NOVIEMBRE DE 2022 13:00PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
