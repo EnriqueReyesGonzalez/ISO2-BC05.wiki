@@ -1,6 +1,6 @@
 # TABLAS DE ESFUERZO
 ## SERVIDOR
-[![esfuerzo-servidor.png](https://i.postimg.cc/3wSVqxd9/esfuerzo-servidor.png)](https://postimg.cc/SX9g2qLz)
+[![esfuerzo-servidor.png](https://i.postimg.cc/3wSVqxd9/esfuerzo-servidor.png)](https://postimg.cc/rzQnCqD8)
 
 ## USUARIO/CLIENTE
 [![esfuerzo-usuario.png](https://i.postimg.cc/QdSyBdks/esfuerzo-usuario.png)](https://postimg.cc/LJYTwRb0)
