@@ -13,7 +13,7 @@
 
 # TABLAS DE PLANIFICACIÓN
 ## SERVIDOR
-[![Sin-t-tulo.png](https://i.postimg.cc/HsCqmxH7/Sin-t-tulo.png)](https://postimg.cc/rzQnCqD8)
+![image](https://user-images.githubusercontent.com/114391531/203641212-b3f617d2-1d33-48f7-bf1b-500b1337bf2d.png)
 
 ## USUARIO/CLIENTE
 [![planificacion-usuario.png](https://i.postimg.cc/3NBcgr5g/planificacion-usuario.png)](https://postimg.cc/2L1GYD56)
