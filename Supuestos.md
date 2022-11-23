@@ -1,5 +1,5 @@
 * Iteración 0 son 7 días y con un coste de 500 euros.
-* Iteración final son 
+* Iteración final son 11 y con un coste de 2500 euros.
 * Jornada 8 horas diarias.
 * De Lunes a Viernes.
 * No hay festivos.
