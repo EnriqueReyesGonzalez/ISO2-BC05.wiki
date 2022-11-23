@@ -25,6 +25,11 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 [Cuarta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+
+
+
+
+
 # JUEVES 3 DE NOVIEMBRE DE 2022 13:00PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
