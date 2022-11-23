@@ -15,7 +15,7 @@ Una vez esté seleccionada uno de los negocios, el sistema accederá a la base d
 En caso de que uno de los negocios no esté disponible ese día, se mostrará por pantalla el aviso de indisponibilidad del negocio dicho día.
 Cada negocio tendrá que indicar la dirección exacta, servicios y teléfono de contacto y otras opcionales dependiendo el tipo de negocio, por ejemplo un restaurante la carta o un hotel los precios por habitación
 
-* Reservas??:
+* Responder a los comentarios:
 > El sistema nos permitirá realizar reservas en los negocios disponibles que se encuentran en la ruta elegida, una vez elegida la ruta, el usuario puede ver los negocios disponibles de esa ruta y tendrá la opción de realizar una petición de reserva en un negocio a una hora y fecha concretas, una vez realizada, esa petición llegará al responsable del negocio el cual podrá aceptar o rechazar esa petición.
 Si la petición es aceptada se almacena la reserva y se dejará de mostrar por pantalla el hueco libre que habia para reservar a esa hora y fecha, ya que ha sido ocupado.
 Si la petición es rechazada, se le indicará al usuario de que se ha podido realizar la reserva.
