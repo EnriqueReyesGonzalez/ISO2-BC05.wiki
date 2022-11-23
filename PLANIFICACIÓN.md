@@ -1,6 +1,6 @@
 # TABLAS DE ESFUERZO
 ## SERVIDOR
-[![esfuerzo-servidor.png](https://i.postimg.cc/3wSVqxd9/esfuerzo-servidor.png)](https://postimg.cc/rzQnCqD8)
+[![esfuerzo-servidor.png](https://i.postimg.cc/3wSVqxd9/esfuerzo-servidor.png)](https://postimg.cc/3wSVqxd9)
 
 ## USUARIO/CLIENTE
 [![esfuerzo-usuario.png](https://i.postimg.cc/QdSyBdks/esfuerzo-usuario.png)](https://postimg.cc/LJYTwRb0)
@@ -13,7 +13,7 @@
 
 # TABLAS DE PLANIFICACIÓN
 ## SERVIDOR
-[![planificacion-servidor.png](https://i.postimg.cc/qvbHPLF8/planificacion-servidor.png)](https://postimg.cc/rzQnCqD8)
+[![planificacion-servidor.png](https://i.postimg.cc/rzQnCqD8/planificacion-servidor.png)](https://postimg.cc/rzQnCqD8)
 
 ## USUARIO/CLIENTE
 [![planificacion-usuario.png](https://i.postimg.cc/3NBcgr5g/planificacion-usuario.png)](https://postimg.cc/2L1GYD56)
