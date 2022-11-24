@@ -5,6 +5,7 @@
 * Corregir errores
 * Completar planificación provisional que se seguirá a partir de ahora
 * Hacer planificación para cada actor del proyecto (peregrino, servidor, administrador y usuario)
+* Finalizar de conectar Maven al proyecto.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 [Sexta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
