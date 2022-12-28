@@ -1,4 +1,31 @@
-# MIÉRCOLES 23/11/2022 13:00PM-14:30PM 18:00PM-21:00PM
+# MIÉRCOLES 07 DE DICIEMBRE DE 2022 13:00 PM - 14:30 PM
+## RESUMEN DE LA REUNIÓN
+### OBJETIVOS DE LA REUNIÓN
+* Terminar implementaciones.
+* Dejar todo a punto para la siguiente tarea (implementación).
+* Puesta en marcha de la iteración 2
+## ACTA DE REUNIÓN 
+Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
+[Octava reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+
+
+
+
+# MIÉRCOLES 30 DE NOVIEMBRE DE 2022 13:00 PM - 14:30 PM
+## RESUMEN DE LA REUNIÓN
+### OBJETIVOS DE LA REUNIÓN
+* Corregir errores.
+* Distribución de tareas.
+* Revisión de requisitos, análisis y diseño de la iteración 1.
+* Ponemos en la descripción que Darío ya no forma parte del grupo.
+## ACTA DE REUNIÓN 
+Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
+[Séptima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+
+
+
+
+# MIÉRCOLES 23 DE NOVIEMBRE DE 2022 13:00 PM - 14:30 PM Y 18:00 PM - 21:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
 * Modificar GitHub
@@ -13,7 +40,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 
 
 
-# MIÉRCOLES 16 DE NOVIEMBRE DE 2022 13:00PM
+# MIÉRCOLES 16 DE NOVIEMBRE DE 2022 13:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
 * Crear planificación provisional del proyecto con su respectivo Excel
@@ -28,7 +55,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 
 
 
-# MIÉRCOLES 9 DE NOVIEMBRE DE 2022 13:00PM
+# MIÉRCOLES 9 DE NOVIEMBRE DE 2022 13:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
 * Crear parejas para estudiar la gestión de configuración y gestión de calidad
@@ -45,7 +72,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 
 
 
-# JUEVES 3 DE NOVIEMBRE DE 2022 13:00PM
+# JUEVES 3 DE NOVIEMBRE DE 2022 13:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
 * Traspasar los requisitos funcionales a casos de uso
@@ -75,7 +102,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 [Segunda reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/SEGUNDA%20ACTA%20REUNIÓN%20BC05.pdf)
 
 
-# JUEVES 20 DE OCTUBRE DE 2022 12:00 PM
+# JUEVES 20 DE OCTUBRE DE 2022 12:00 PM 
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
 * Selección de un calendario de reuniones periódicas.
