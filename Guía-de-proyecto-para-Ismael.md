@@ -61,61 +61,61 @@ Pero en este apartado para una fácil evaluación para el profesor enseñaremos 
 La iteración 0 va desde el 14 de noviembre hasta el 25, mientras que la iteración final empieza el 22 y acaba el 30 de diciembre.
 # Iteracion 1
 Git iteración 1 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion1 
-Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/7 
-Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/6 
-Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/9 
-Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/8 
-Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/10 
-Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/10 
-Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/13 
-Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/12 
-Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/15 
-Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/14 
+Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/7
+Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/6
+Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/9
+Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/8
+Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/10
+Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/11
+Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/13
+Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/12
+Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/15
+Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/14
 # Iteracion 2
-Git iteración 2 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion2 
-Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/16 
-Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/17 
-Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/18 
-Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/19 
-Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/20 
-Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/21 
-Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/22 
-Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/23 
-Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/24 
-Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/25 
+Git iteración 2 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion2
+Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/16
+Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/17
+Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/18
+Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/19
+Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/20
+Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/21
+Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/22
+Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/23
+Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/24
+Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/25
 # Iteracion 3
-Git iteración 3 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion3 
-Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/27 
-Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/30 
-Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/28 
-Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/29 
-Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/31 
-Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/32 
-Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/33 
-Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/34 
-Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/35 
-Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/36 
+Git iteración 3 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion3
+Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/27
+Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/30
+Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/28
+Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/29
+Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/31
+Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/32
+Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/33
+Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/34
+Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/35
+Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/36
 # Iteracion 4
-Git iteración 4 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion4 
-Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/37 
-Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/40 
-Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/38 
-Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/39 
-Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/41 
-Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/42 
-Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/43 
-Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/44 
-Pruebas Servidor  https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/45 
-Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/46 
-# Iteracion 5 
-Git iteración 5 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion5 
-Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/47 
-Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/49 
-Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/48 
-Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/50 
-Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/51 
-Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/52 
-Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/53 
-Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/54 
-Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/55 
-Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/56
+Git iteración 4 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion4
+Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/37
+Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/40
+Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/38
+Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/39
+Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/41
+Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/42
+Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/43
+Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/44
+Pruebas Servidor  https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/45
+Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/46
+# Iteracion 5
+Git iteración 5 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion5
+Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/47
+Requisitos cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/49
+Análisis Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/48
+Análisis Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/50
+Diseño Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/51
+Diseño cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/52
+Implementación Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/53
+Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/54
+Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/55
+Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/5
