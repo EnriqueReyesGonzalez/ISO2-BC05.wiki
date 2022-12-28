@@ -1,0 +1,3 @@
+Debido a que uno de los integrantes del grupo se marchó hubo varios cambios pactados con el cliente Ismael:
+* Se cambio la planificación y las partes que le tocaban a Darío se contrato a un miembro que hiciese su parte( en la practica nos lo repartimos entre los diferentes componentes).
+* Debido a que había un requisito por integrante del grupo como el grupo paso a componerse de 5 personas hicimos lo mismo con las iteraciones, en vez de sacar una iteración 6 el proyecto termina con la iteración 5 y la iteración final.
