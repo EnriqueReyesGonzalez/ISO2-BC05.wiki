@@ -25,7 +25,7 @@ Observar en la carpeta de actas el pdf asociado con la primera acta de reunión 
 * Documentar de forma concisa que debe y no debe hacer el sistema con cada requisito funcional base.
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Segunda reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/SEGUNDA%20ACTA%20REUNIÓN%20BC05.pdf)
+[Segunda reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/SEGUNDA%20ACTA%20REUNI%C3%93N%20BC05.pdf)
 
 
 
@@ -43,7 +43,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Conectar a maven con el repositorio de github
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Tercera reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Tercera reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/TERCERA%20ACTA%20REUNI%C3%93N%20BC05.pdf)
 
 
 
@@ -59,7 +59,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Andrés y Tomás: Investigar gestión de configuración e implementar cada uno sus CDU
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Cuarta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Cuarta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/CUARTA%20ACTA%20REUNI%C3%93N%20BC05.pdf)
 
 
 
@@ -71,7 +71,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Repasar todos los casos de uso comentados en la reunión anterior
 ## ACTA DE REUNION
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Quinta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Quinta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/QUINTA%20ACTA%20REUNI%C3%93N%20BC05.pdf)
 
 
 
@@ -86,7 +86,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Finalizar de conectar Maven al proyecto.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Sexta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Sexta reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/SEXTA%20ACTA%20REUNI%C3%93N%20BC05.pdf)
 
 
 
@@ -100,7 +100,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Ponemos en la descripción que Darío ya no forma parte del grupo.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Séptima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Séptima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/SEPTIMA_ACTA_REUNION_BC05.pdf)
 
 
 
@@ -113,7 +113,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Puesta en marcha de la iteración 2.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Octava reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Octava reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/OCTAVA_ACTA_REUNION_BC05.pdf)
 
 
 
@@ -127,7 +127,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Empezar iteración 4.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Novena reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Novena reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/NOVENA_ACTA_REUNION_BC05.pdf)
 
 
 
@@ -139,7 +139,7 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Continuar la iteración 5.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Décima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Décima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/DECIMA_ACTA_REUNION_BC05.pdf)
 
 
 
@@ -151,4 +151,4 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 * Finalizamos el proyecto.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
-[Undécima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Undécima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/UNDECIMA_ACTA_REUNION_BC05.pdf)
