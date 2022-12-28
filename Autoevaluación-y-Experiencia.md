@@ -3,6 +3,8 @@
 
 ## Autocritica
 
+## Que se ha aprendido
+
 ## Comentarios sobre la asignatura
 
 ## Consejos para alumnos del año que viene
@@ -11,6 +13,8 @@
 ## Nota autoevaluación
 
 ## Autocritica
+
+## Que se ha aprendido
 
 ## Comentarios sobre la asignatura
 
@@ -21,6 +25,8 @@
 
 ## Autocritica
 
+## Que se ha aprendido
+
 ## Comentarios sobre la asignatura
 
 ## Consejos para alumnos del año que viene
@@ -30,6 +36,8 @@
 
 ## Autocritica
 
+## Que se ha aprendido
+
 ## Comentarios sobre la asignatura
 
 ## Consejos para alumnos del año que viene
@@ -38,6 +46,8 @@
 ## Nota autoevaluación
 
 ## Autocritica
+
+## Que se ha aprendido
 
 ## Comentarios sobre la asignatura
 
