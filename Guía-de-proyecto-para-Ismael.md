@@ -189,3 +189,14 @@ Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues
 Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/55
 
 Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/5
+
+# Parte 2 Pruebas
+## Problema 1:
+https://github.com/EnriqueReyesGonzalez/ISO2-BC05-TestingP1
+## Problema 2:
+https://github.com/IsaacGonzalez1/ISO2-BC05-TestingP2
+## Problemas 3:
+https://github.com/andreslopez150/ISO2-BC05-TestingP3
+
+
+
