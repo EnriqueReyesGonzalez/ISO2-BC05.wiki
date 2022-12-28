@@ -59,7 +59,7 @@ Toda la planificación del PUD se puede consultar en el siguiente enlace [https:
 Pero en este apartado para una fácil evaluación para el profesor enseñaremos cuando estaban planeado las distintas iteraciones y el respectivo cerramiento de issues
  
 La iteración 0 va desde el 14 de noviembre hasta el 25, mientras que la iteración final empieza el 22 y acaba el 30 de diciembre.
-# Iteracion 1
+## Iteracion 1
 
 Git iteración 1 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion1 
 
@@ -81,10 +81,9 @@ Implementación Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues
 
 Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/15
 
-
 Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/14
 
-# Iteracion 2
+## Iteracion 2
 Git iteración 2 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion2
 
 Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/16
@@ -107,7 +106,7 @@ Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/24
 
 Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/25
 
-# Iteracion 3
+## Iteracion 3
 Git iteración 3 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion3
 
 Requisitos Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/27
@@ -130,7 +129,7 @@ Pruebas Servidor https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/35
 
 Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/36
 
-# Iteracion 4
+## Iteracion 4
 
 Git iteración 4 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion4
 
@@ -154,7 +153,7 @@ Pruebas Servidor  https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/45
 
 Pruebas Cliente https://github.com/EnriqueReyesGonzalez/ISO2-BC05/issues/46
 
-# Iteracion 5
+## Iteracion 5
 
 Git iteración 5 https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/Iteracion5
 
