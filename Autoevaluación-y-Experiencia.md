@@ -1,4 +1,4 @@
-#Andrés
+# Andrés
 ## Nota autoevaluación
 
 ## Autocritica
@@ -7,7 +7,7 @@
 
 ## Consejos para alumnos del año que viene
 
-Tomas
+# Tomas
 ## Nota autoevaluación
 
 ## Autocritica
@@ -16,7 +16,7 @@ Tomas
 
 ## Consejos para alumnos del año que viene
 
-Isaac
+# Isaac
 ## Nota autoevaluación
 
 ## Autocritica
@@ -25,7 +25,7 @@ Isaac
 
 ## Consejos para alumnos del año que viene
 
-Natalia
+# Natalia
 ## Nota autoevaluación
 
 ## Autocritica
@@ -34,7 +34,7 @@ Natalia
 
 ## Consejos para alumnos del año que viene
 
-Enrique
+# Enrique
 ## Nota autoevaluación
 
 ## Autocritica
