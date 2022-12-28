@@ -118,13 +118,12 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 
 
 
-# MIÉRCOLES 14 DE DICIEMBRE DE 2022 13:00 PM
+# MIÉRCOLES 11 DE DICIEMBRE DE 2022 13:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
 * Terminar implementaciones.
 * Dejar todo a punto para la siguiente tarea (implementación).
-* Repasar lo que teníamos hecho de la iteración 3.
-* Empezar iteración 4.
+* Puesta en marcha de la iteración 3.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 [Novena reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/NOVENA_ACTA_REUNION_BC05.pdf)
@@ -132,11 +131,12 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 
 
 
-# MIÉRCOLES 21 DE DICIEMBRE DE 2022 13:00 PM
+# MIÉRCOLES 15 DE DICIEMBRE DE 2022 13:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
-* Repasar lo que llevamos de la iteración 5.
-* Continuar la iteración 5.
+* Terminar implementaciones.
+* Dejar todo a punto para la siguiente tarea (implementación).
+* Puesta en marcha de la iteración 4.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 [Décima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/DECIMA_ACTA_REUNION_BC05.pdf)
@@ -144,11 +144,12 @@ Observar en la carpeta de actas el pdf asociado con el acta de reunión del grup
 
 
 
-# MIÉRCOLES 28 DE DICIEMBRE DE 2022 13:00 PM
+# MIÉRCOLES 19 DE DICIEMBRE DE 2022 13:00 PM
 ## RESUMEN DE LA REUNIÓN
 ### OBJETIVOS DE LA REUNIÓN
-* Terminar pruebas de la iteración 5.
-* Finalizamos el proyecto.
+* Terminar implementaciones.
+* Dejar todo a punto para la siguiente tarea (implementación).
+* Puesta en marcha de la iteración 5.
 ## ACTA DE REUNIÓN 
 Observar en la carpeta de actas el pdf asociado con el acta de reunión del grupo:
 [Undécima reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/UNDECIMA_ACTA_REUNION_BC05.pdf)
