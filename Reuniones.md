@@ -10,7 +10,7 @@
 * Enrique debe preguntar al cliente sobre el requisito funcional reservar y si es prioritario.
 ## PRIMERA ACTA DE REUNIÓN
 Observar en la carpeta de actas el pdf asociado con la primera acta de reunión del grupo:
-[Primera Reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/tree/main/Acta%20de%20Reuniones)
+[Primera Reunión](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/blob/main/Acta%20de%20Reuniones/PRIMERA%20ACTA%20REUNI%C3%93N%20BC05.pdf)
 
 
 
