@@ -1,13 +1,18 @@
 # Andrés
 ## Nota autoevaluación
+Nuestro trabajo deberia estar entorno al 6-7, hemos tenidos fallos entorno a la planificación y en la parte de testing pero no lo considero un mal trabajo en general, se le han dedicado muchas horas y ha quedado razonablemente bien.
 
 ## Autocritica
+Al principio al no saber realmente lo que teníamos que hacer lo tomamos con mucha calma, hay que empezar con la definición de requisitos el dia 1 y la planificación en cuanto se trabaja en la clase teórica el PUD después ya si coges el ritmo de lo que tienes que hacer y todo va saliendo.
 
 ## Que se ha aprendido
+En mi caso particular, habiendo superado la asignatura de API antes que ISO2 la parte de planificación me pareció similar pero en la realización de pruebas he aprendido a realizarlas pero sobretodo a pensar en como programar algo para después poder probarlo ya que te encuentras con un código que no has hecho tu y que tienes que corregir para poder hacer esas pruebas.
 
 ## Comentarios sobre la asignatura
-
+No suele quedar claro lo que hay que hacer, dejarnos libremente marcar los objetivos es intencional pero nos lleva a retrasos, no saber que hacer y perder tiempo al ir sin rumbo e incluso hacer cosas que no corresponden perdiendo el tiempo y el esfuerzo, por ejemplo en API el laboratorio se dedica también a realizar casos que después puedes aplicar en tu practica y hay varias entregas con ciertos objetivos. 
 ## Consejos para alumnos del año que viene
+
+Dejaros de tanto pensar y poneros con requisitos y planificación, como si fuera un problema de teoria y empezar a hacer commits
 
 # Tomas
 ## Nota autoevaluación
