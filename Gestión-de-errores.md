@@ -1,4 +1,4 @@
-# ERRORES COMETIDOS
+# Errores cometidos
 Algunos de los errores que hemos cometido a la hora de realizar este proyecto han sido los siguientes:
 
 - En primer lugar, no teniamos muy claro cómo empezar a hacer ni qué hacer, pero poco a poco fuimos entendiéndolo y avanzando.
