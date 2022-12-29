@@ -93,6 +93,8 @@ Toda la planificación del PUD se puede consultar en el siguiente enlace
 [https://github.com/EnriqueReyesGonzalez/ISO2-BC05/wiki/Planificación](https://github.com/EnriqueReyesGonzalez/ISO2-BC05/wiki/Planificaci%C3%B3n) 
 Pero en este apartado para una fácil evaluación para el profesor enseñaremos cuando estaban planeado las distintas iteraciones y el respectivo cerramiento de issues
  
+![image](https://user-images.githubusercontent.com/115165698/209951262-9f9bdf8c-699c-4bdd-9ad4-f385d42524ff.png)
+
 La iteración 0 va desde el 14 de noviembre hasta el 25, mientras que la iteración final empieza el 22 y acaba el 30 de diciembre.
 ## Iteracion 1
 
