@@ -1,8 +1,13 @@
 Este apartado de la Wiki es una guía para la corrección de las prácticas de ISO 2 del grupo BC-05.
 # Indice de la Wiki
  
+![image](https://user-images.githubusercontent.com/115165698/209950902-da1d8da3-6eb8-48d7-8d8a-359de9ff321e.png)
+
 ## Home
 Es la página de inicio del proyecto.
+
+## Autoevaluación y experiencia
+Nuestras experiencias, problemas, notas a nosotros mismos y comentarios para los alumnos del año que viene.
 
 ## Gestión de Riesgos
 Los problemas que encontrarnos y como lo solucionamos.
