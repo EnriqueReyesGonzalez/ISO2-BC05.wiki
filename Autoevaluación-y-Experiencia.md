@@ -29,14 +29,25 @@ Que empiecen cuanto antes, probar como se empieza la práctica y en cuanto se te
 
 # Isaac
 ## Nota autoevaluación
+Al igual que el resto de mis compañeros mi opinión es la misma en cuanto a la nota la cual podría llegar a ser un 7 en nuestro trabajo, ya que hemos tenido varios errores a la hora de realizar las iteraciones de la primera practica, errores en cerrar issues, desorganización en cuanto un compañero abandonó el equipo, además de llegar tarde y no poder entregarlo en las fechas previstas. Pero no tardamos mucho en solventar todos los problemas que nos iban surgiendo y al final lo que más creo que importa es que trabajamos en equipo para completar todo y a tiempo el resto de cosas.
 
 ## Autocritica
 
+En cuanto a autocritica, considero que al principio tuvimos una desorganización e íbamos haciendo cosas a la prisa, pero a medida que iba avanzando el proyecto iba mejorando mucho el buen ambiente dentro del grupo. Si que es verdad que un compañero nuestro abandonó el equipo y se nos fastidió toda la planificación que teníamos, pero a medida que nos ibamos organizando, hemos podido solventar esos problemas, aún habiendo algunos errores, hemos conseguido hacer lo mejor posible.
+
 ## Que se ha aprendido
+
+Por mi parte debo decir que se aprende con este laboratorio a planificar por completo un proyecto software, con todas sus fases y bien organizado.
 
 ## Comentarios sobre la asignatura
 
+Pienso de igual manera que el resto de mis compañeros, al principio es muy lioso.
+Con la información que ofrecen en el moodle yo no lo considero completo porque las dudas se han solventado a bases de tutorías y de esa manera poder avanzar con el proyecto.
+En cuanto a asignatura lo considero una asignatura importante y un laboratorio importante para conocer a desarrollar un proyecto software, aparte de un profesor muy amable y que se implica en las tutorías y el laboratorio.
+
 ## Consejos para alumnos del año que viene
+
+Considero que en cuanto formasen grupo y se conociera la práctica, empezasen cuanto antes para llevarlo al día y no lo vayan retrasando
 
 # Natalia
 ## Nota autoevaluación
