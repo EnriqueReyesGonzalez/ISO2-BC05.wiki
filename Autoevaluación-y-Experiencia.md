@@ -22,7 +22,7 @@ También hemos tenido muchos problemas para poder configurar todo el entorno de 
 He aprendido a como se gestiona un proyecto en la vida real, como se va avanzando en un proyecto y como poco a poco se va formando la versión final de un programa, una aplicación...
 
 ## Comentarios sobre la asignatura
-Al principio es todo muy lioso, son muchas cosas las que hay que tener en cuenta sin saber como funciona nada. En cuanto van pasando las sesiones prácticas y alguna que otra tutoría vas viendo el camino que hay que seguir para sacar el proyecto adelante. Lo único que me ha disgustado a nivel personal son los entorno de desarrollo que tenemos que manejar en la asigtura, ya que no me gusta nada el funcionamiento de eclipse, el cual es bastante engorroso de configurar y se ha quedado atrasado con respecto a otros entornos.
+Al principio es todo muy lioso, son muchas cosas las que hay que tener en cuenta sin saber como funciona nada. En cuanto van pasando las sesiones prácticas y alguna que otra tutoría vas viendo el camino que hay que seguir para sacar el proyecto adelante. Lo único que me ha disgustado a nivel personal son los entornos de desarrollo que tenemos que manejar en la asigtura, ya que no me gusta nada el funcionamiento de eclipse, el cual es bastante engorroso de configurar y se ha quedado atrasado con respecto a otros entornos.
 
 ## Consejos para alumnos del año que viene
 Que empiecen cuanto antes, probar como se empieza la práctica y en cuanto se tengan la primera duda pedir tutorías para ver por donde hay que seguir.
@@ -40,14 +40,19 @@ Que empiecen cuanto antes, probar como se empieza la práctica y en cuanto se te
 
 # Natalia
 ## Nota autoevaluación
+Creo que la nota de nuestro trabajo podría rondar el 7'5 u 8 ya que le hemos dedicado mucho esfuerzo y tiempo, y aunque a pesar de ello tenemos algunos errores y además no hemos podido entregar en la fecha indicada, hemos conseguido hacerlo todo lo mejor posible.
 
 ## Autocritica
+Al principio tuvimos problemas para entender qué hacer y cómo hacer las cosas pero lo fuimos resolviendo, a pesar de ese problema y del problema con la planificación creo que ha habido un buen ambiente en el grupo en todo momento y nos hemos ayudado todos con todo lo que hemos podido y gracias a esto se ha hecho más amena la realización del trabajo.
 
 ## Que se ha aprendido
+De este trabajo he aprendido cómo se gestiona un proyecto, la manera de planificarlo todo y la importancia de tener que seguir esa planificación, y los pasos que hay que seguir.
 
 ## Comentarios sobre la asignatura
+Me ha parecido una asignatura interesante y que en un tiempo nos va a ser bastante útil, pero en algunos momentos me hubiera gustado tener un poco más de información para hacer algunas partes del laboratorio.
 
 ## Consejos para alumnos del año que viene
+Empezar el proyecto con tiempo y que todo el equipo se mantenga constante trabajando para que no se les atasque nada y puedan tener suficiente tiempo para todo.
 
 # Enrique
 ## Nota autoevaluación
