@@ -1,14 +1,22 @@
 Este apartado de la Wiki es una guía para la corrección de las prácticas de ISO 2 del grupo BC-05.
 # Indice de la Wiki
  
-Home: es la página de inicio del proyecto.
-Gestión de Riesgos: Los problemas que encontrarnos y como lo solucionamos
-Guía del proyecto: la pagina actual donde se da una guía de los pasos del proyecto para su evaluación.
-Planificación: Un apartado donde se hace la planificación del Proceso Unificado de desarrollo, con la asignación de las diferentes partes de este a los componentes del grupo, también calculando el esfuerzo del proyecto y la Agenda de este
-Requisitos funcionales: nuestra selección de los requisitos funcionales para establecer toda la arquitectura del sistema, con una explicación de lo que debe hacer el sistema con ese requisito y también que no debería hacer.
-Reuniones: un espacio donde se guardan todas las reuniones del proyecto, donde se hace un resumen de la reunión junto a un enlace del acta de reunión con una explicación mas detallada de esta.
-Supuestos: aquí es donde reunimos todos los supuestos de nuestro proyecto, desde donde empieza el proyecto, cuanto cobra cada miembro, las iteraciones inicial y final y en general todo lo necesario para poner en marcha el proyecto.
-Tareas y feedback de profesor: un seguimiento de las clases de practica donde anotamos en diferentes fechas los puntos que deberíamos tener en cuenta para el proyecto.
+## Home: es la página de inicio del proyecto.
+
+## Gestión de Riesgos: Los problemas que encontrarnos y como lo solucionamos.
+
+## Guía del proyecto: la pagina actual donde se da una guía de los pasos del proyecto para su evaluación.
+
+## Planificación: Un apartado donde se hace la planificación del Proceso Unificado de desarrollo, con la asignación de las diferentes partes de este a los componentes del grupo, también calculando el esfuerzo del proyecto y la Agenda de este.
+
+## Requisitos funcionales: nuestra selección de los requisitos funcionales para establecer toda la arquitectura del sistema, con una explicación de lo que debe hacer el sistema con ese requisito y también que no debería hacer.
+
+## Reuniones: un espacio donde se guardan todas las reuniones del proyecto, donde se hace un resumen de la reunión junto a un enlace del acta de reunión con una explicación mas detallada de esta.
+
+## Supuestos: aquí es donde reunimos todos los supuestos de nuestro proyecto, desde donde empieza el proyecto, cuanto cobra cada miembro, las iteraciones inicial y final y en general todo lo necesario para poner en marcha el proyecto.
+
+## Tareas y feedback de profesor: un seguimiento de las clases de practica donde anotamos en diferentes fechas los puntos que deberíamos tener en cuenta para el proyecto.
+
 # Diario de proyecto.
 ## Primera reunión. 
 Empezamos la semana del jueves 20 de octubre con la primera reunión del grupo, los integrantes éramos:
