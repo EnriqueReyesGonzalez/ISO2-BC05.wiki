@@ -35,6 +35,3 @@
 # CONTROL DE VERSIONES
 ![image](https://user-images.githubusercontent.com/73300438/209946033-a460f815-537c-4435-8053-dccf4b20f68f.png)
 
-
-
-anadir retraso dia 21
