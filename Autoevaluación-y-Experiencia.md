@@ -67,11 +67,14 @@ Empezar el proyecto con tiempo y que todo el equipo se mantenga constante trabaj
 
 # Enrique
 ## Nota autoevaluación
-
+Aunque se hayan cometido errores creo que un 8 es lo justo, tanto yo como mis compañeros hemos trabajado muchísimo y nos hemos sacado las castañas del fuego sin tener un guía exacta de que había que hacer, horas horas y horas de reuniones para poder entenderlo todo y solucionar entre todos los errores y frustraciones por los que hemos pasado, no podría dar una nota inferior porque me parece un insulto a nuestro esfuerzo.
 ## Autocritica
-
+Al principio del proyecto íbamos a la deriva, hasta que no vimos que otros grupos ya estaban avanzando nos supimos que nos teníamos que poner las pilas, errores triviales como cerrar un issue en un día en especifico es lo normal asique no le doy mucha relevancia.
 ## Que se ha aprendido
-
+Organización en un proyecto son una guía clara dude como hacerlo y con un grupo amplio al cual no estamos acostumbrados como es uno de 6 personas.
 ## Comentarios sobre la asignatura
-
+La parte teórica de la asignatura me encanta, es una información verdaderamente útil y sobre todo interesante que anima a ir a las clases y estar atento a las mismas, con una gran comunicación entre el alumno y profesor. 
+Por otro lado la practica me ha parecido bastante regular, se nos daba conceptos muy abstractos y teníamos que estar indagando para entenderlos, una cosa es investigar por uno mismo para tener un conocimiento completo de la practica otra es partir con una idea nula, los pdfs de las practicas ayudan lo mínimo excepto cosas como conectar maven(que también tuvimos que necesitar recursos externos).
+En general me parece que esta practica no tiene ninguna empatía con el alumno, como si la asignatura fuese la única que tenemos en todo el cuatrimestre entre hacer las preguntas tipo test todas las semanas, los dos trabajos teóricos, reuniones semanales para que quede claro lo que hay que hacer, puedo decir con certeza que mas de la mitad de mi tiempo en trabajos este cuatrimestre ha sido haciendo el de ISO 2, dejando de lado otros trabajos o incluso pudiendo aprovechar ese tiempo a estudiar, creo que si se bajase la carga de trabajo el alumno retendría mejor todo lo que pasa y tiene que hacer.
 ## Consejos para alumnos del año que viene
+Poneos a hacer el PUD en cuanto tengáis los requisitos e id a clase teórica.
