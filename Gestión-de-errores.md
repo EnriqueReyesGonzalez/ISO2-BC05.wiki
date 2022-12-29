@@ -1,5 +1,5 @@
 # Errores cometidos
-Algunos de los errores que hemos cometido a la hora de realizar este proyecto han sido los siguientes:
+Errores que hemos cometido a la hora de realizar este proyecto han sido los siguientes:
 
 - En primer lugar, no teniamos muy claro cómo empezar a hacer ni qué hacer, pero poco a poco fuimos entendiéndolo y avanzando.
 - Tardamos un tiempo en hacer el PUD ya que al principio no sabíamos cómo hacerlo, y además, a esto se le suma la salida de un miembro del grupo que hizo que tuvieramos que replanificar todo y quitar una iteración.
